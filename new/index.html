@@ -183,12 +183,13 @@ footer { padding: 36px 0; border-top: 1px solid var(--border); text-align: cente
 <section id="news">
   <h2 class="section-title">News</h2>
   <div class="stats-row">
-    <div class="stat-item"><div class="stat-num">51+</div><div class="stat-label">Publications</div></div>
+    <div class="stat-item"><div class="stat-num">52+</div><div class="stat-label">Publications</div></div>
     <div class="stat-item"><div class="stat-num">1,035</div><div class="stat-label">Citations</div></div>
     <div class="stat-item"><div class="stat-num">14</div><div class="stat-label">h-index</div></div>
     <div class="stat-item"><div class="stat-num">6,965</div><div class="stat-label">GitHub Stars</div></div>
   </div>
   <ul class="news-list" id="newsList">
+    <li class="news-item"><span class="news-date">2026.12</span><span class="news-content">Two papers accepted at <strong>ICLR 2027</strong> &mdash; <a href="https://openreview.net/forum?id=KIsuZ4ObE5">SAC</a> and <a href="https://openreview.net/forum?id=LhzycTQBqu">OmniGym</a>.</span></li>
     <li class="news-item"><span class="news-date">2026.11</span><span class="news-content">Talk at <strong>CNCF Artificial Intelligence Technical Community Group</strong>: <a href="https://ocgroups.dev/cncf/group/6auhr3u/event/e5xxdrh">Mooncake: Shared KV Cache and Data Movement for Distributed AI Inference and RL</a>.</span></li>
     <li class="news-item"><span class="news-date">2026.10</span><span class="news-content">New preprint: <a href="https://arxiv.org/abs/2610.38355"><strong>FlatCake</strong></a> &mdash; A Flat KVCache Storage Architecture for LLM Serving.</span></li>
     <li class="news-item"><span class="news-date">2026.10</span><span class="news-content">Two talks at <a href="https://shenzhen2026.gosim.org/schedule/"><strong>GOSIM Shenzhen 2026</strong></a> on Mooncake for reinforcement learning and inference.</span></li>
@@ -215,7 +216,7 @@ footer { padding: 36px 0; border-top: 1px solid var(--border); text-align: cente
 <section id="publications">
   <h2 class="section-title">Publications</h2>
   <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:18px;">
-    51+ papers at top systems venues: SIGCOMM, SC (2), SOSP (2), ASPLOS (2), ATC (6), EuroSys (2), VLDB (2), ICDE, TPDS (3), ToN, ToS, IEEE TC, DAC (2), CLUSTER (2), INFOCOM.
+    52+ papers at leading systems and AI venues, including ICLR (2), SIGCOMM, SC (2), SOSP (2), ASPLOS (2), ATC (6), EuroSys (2), VLDB (2), ICDE, TPDS (3), ToN, ToS, IEEE TC, DAC (2), CLUSTER (2), INFOCOM.
     <a href="https://scholar.google.com/citations?user=8zXo0KMAAAAJ&hl=en" style="color:var(--accent);font-weight:500;">Google Scholar</a>.
   </p>
   <div class="pub-filter">
@@ -226,6 +227,12 @@ footer { padding: 36px 0; border-top: 1px solid var(--border); text-align: cente
     <button onclick="filterPubs('kernel', this)">Kernel / OS</button>
   </div>
   <div id="pubList">
+
+    <div class="pub-year">2027</div>
+
+    <div class="pub-item" data-tag="llm"><div class="pub-title">SAC: Disaggregated KV Cache System for Sparse Attention LLMs with CXL</div><div class="pub-authors">R Ma, <span class="me">T Ma</span>, J Li, H Zha, X Shang, Q Hu, Z Liu, X Yang, T Ma, G Luo</div><div class="pub-venue"><span class="venue-name">ICLR 2027</span></div><div class="pub-links"><a href="https://openreview.net/forum?id=KIsuZ4ObE5" target="_blank" rel="noopener noreferrer">OpenReview</a><a href="https://arxiv.org/abs/2606.19746" target="_blank" rel="noopener noreferrer">arXiv</a></div></div>
+
+    <div class="pub-item" data-tag="llm"><div class="pub-title">OmniGym: A Closed-Loop Evaluation Framework for Full-Duplex Omni Models</div><div class="pub-authors">M Li, Z Li, Z Liu, D Ding, X Yang, R Ma, <span class="me">T Ma</span>, Y Huang, Y Xiao, Y Qiu</div><div class="pub-venue"><span class="venue-name">ICLR 2027</span></div><div class="pub-links"><a href="https://openreview.net/forum?id=LhzycTQBqu" target="_blank" rel="noopener noreferrer">OpenReview</a><a href="https://github.com/lizy3838/omnigym" target="_blank" rel="noopener noreferrer">Code</a></div></div>
 
     <div class="pub-year">2026</div>
 
@@ -238,8 +245,6 @@ footer { padding: 36px 0; border-top: 1px solid var(--border); text-align: cente
     <div class="pub-item" data-tag="rdma"><div class="pub-title">Rethinking Transparent TCP Replacement: Practical Lessons from SMC-R in the Cloud</div><div class="pub-authors">J Li, W Gu, W Shi, Y Lu, G Wang, L Lu, Y Yang, J Li, <span class="me">T Ma</span>, T Ma</div><div class="pub-venue"><span class="venue-name">SIGCOMM 2026</span></div></div>
 
     <div class="pub-item" data-tag="kernel"><div class="pub-title">Mercury: Practical User-Space API Remoting for Secure Containers in Public Clouds</div><div class="pub-authors">P Yang, <span class="me">T Ma*</span>, T Zhu, Y Su, Z Yu, Z Wu, J Zeng, S Tan, Z Liu, T Ma</div><div class="pub-venue"><span class="venue-name">SC 2026</span> <span class="pub-badge first">Corresponding</span></div></div>
-
-    <div class="pub-item" data-tag="llm"><div class="pub-title">SAC: Disaggregated KV Cache System for Sparse Attention LLMs with CXL</div><div class="pub-authors">R Ma, <span class="me">T Ma</span>, J Li, H Zha, X Shang, Q Hu, Z Liu, X Yang, <span class="me">T Ma</span>, G Luo</div><div class="pub-venue"><span class="venue-name">arXiv 2026</span></div><div class="pub-links"><a href="https://arxiv.org/abs/2606.19746" target="_blank">arXiv</a></div></div>
 
     <div class="pub-item" data-tag="rdma"><div class="pub-title">HybridSkipList+: Rethinking Distributed Skiplist with Hybrid RDMA and Caching</div><div class="pub-authors">Y Lu, <span class="me">T Ma</span>, D He, X Yu, Z Wang, C Westphal, L Kong</div><div class="pub-venue"><span class="venue-name">IEEE Transactions on Computers 2026</span></div></div>
 
@@ -526,7 +531,7 @@ footer { padding: 36px 0; border-top: 1px solid var(--border); text-align: cente
 </main>
 
 <footer>
-  <div class="container">&copy; 2026 Teng Ma. Last updated November 25, 2026.</div>
+  <div class="container">&copy; 2026 Teng Ma. Last updated December 28, 2026.</div>
 </footer>
 
 <script>

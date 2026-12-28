@@ -42,6 +42,8 @@ main.container { padding-top: 78px; }
 .hero-info h1 { font-size: 2.1rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 4px; }
 .hero-info .title { color: var(--text-secondary); font-size: 1.02rem; margin-bottom: 14px; }
 .hero-info .bio { color: var(--text-secondary); font-size: 0.93rem; line-height: 1.75; margin-bottom: 18px; }
+.hero-info .bio:has(+ .bio) { margin-bottom: 10px; }
+.bio a, .timeline-sub a, .project-card p a { color: var(--accent); text-underline-offset: 3px; }
 .hero-links { display: flex; flex-wrap: wrap; gap: 7px; }
 .hero-links a { display: inline-flex; align-items: center; gap: 5px; color: var(--accent); text-decoration: none; font-size: 0.85rem; font-weight: 500; padding: 5px 13px; border: 1px solid var(--border); border-radius: 18px; transition: all 0.2s; }
 .hero-links a:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
@@ -167,8 +169,14 @@ footer { padding: 36px 0; border-top: 1px solid var(--border); text-align: cente
     <h1>Teng Ma <span style="font-size:1.3rem;font-weight:400;color:var(--text-muted);">/ 马腾</span></h1>
     <p class="title">Staff Engineer &amp; Research Leader, Alibaba Apsara Lab</p>
     <p class="bio">
-      I was born in Anhui, China. I am a Staff Engineer (P8) and Research Leader in the Operating System Lab (OSLab) MLSys group at <strong>Alibaba Cloud</strong>. I received my Ph.D. from <strong>Tsinghua University</strong> (advised by Prof. Yongwei Wu and Prof. Kang Chen, working closely with Dr. Mingxing Zhang and Prof. Xuehai Qian), with postdoctoral research at <strong>CASIA &amp; Alibaba</strong> (advised by Dr. Zhengyu He and Prof. Zhaoxiang Zhang). I spent half a year as a visiting student at Prof. Shan Lu's group at the <strong>University of Chicago</strong>. I build innovative software systems exploiting new hardware and kernel features in novel architectures such as memory disaggregation and LLM. I maintain and contribute to open-source projects including <a href="https://github.com/kvcache-ai/Mooncake" style="color:var(--accent)">Mooncake</a>, <a href="https://github.com/sgl-project/sglang" style="color:var(--accent)">SGLang</a>, <a href="https://github.com/ai-dynamo/dynamo" style="color:var(--accent)">Dynamo</a>, <a href="https://github.com/radixbio/rbg" style="color:var(--accent)">RBG</a>, and <a href="https://github.com/" style="color:var(--accent)">AIGW</a>.
-      I am also a member of the <a href="https://lightseek.org/" style="color:var(--accent)">LightSeek Foundation</a>.
+      I was born in Anhui, China. I am a Staff Engineer (P8) and Research Leader in the MLSys group at <strong>Alibaba Cloud</strong>’s Operating System Lab (OSLab). From 2021 to 2023, I was a Senior Engineer at <strong>Alibaba DAMO Academy</strong>.
+    </p>
+    <p class="bio">
+      I earned my B.S. from the <strong>University of Science and Technology Beijing</strong> in June 2016 and my Ph.D. from <strong>Tsinghua University</strong> in June 2021, both in computer science. At Tsinghua, I was advised by Prof. Yongwei Wu and Prof. <a href="https://kangchenpku.github.io/" target="_blank" rel="noopener noreferrer">Kang Chen</a> and worked closely with Dr. <a href="https://madsys.cs.tsinghua.edu.cn/~zhangmx/" target="_blank" rel="noopener noreferrer">Mingxing Zhang</a> and Prof. <a href="https://alchem.cs.tsinghua.edu.cn/xuehaiq.html" target="_blank" rel="noopener noreferrer">Xuehai Qian</a>. I spent half a year as a visiting student in Prof. Shan Lu’s group at the <strong>University of Chicago</strong>. I later conducted postdoctoral research at <strong>CASIA and Alibaba</strong> under the supervision of Dr. <a href="https://www.antgroup.com/en/about/leadership/zhengyu-he?title=Ant+Group+Management+Team&amp;type=leader" target="_blank" rel="noopener noreferrer">Zhengyu He</a> and Prof. Zhaoxiang Zhang.
+    </p>
+    <p class="bio">
+      I build systems for disaggregated memory and LLM serving using new hardware and OS kernel features. I maintain and contribute to open-source projects including <a href="https://github.com/kvcache-ai/Mooncake">Mooncake</a>, <a href="https://github.com/sgl-project/sglang">SGLang</a>, <a href="https://github.com/ai-dynamo/dynamo">Dynamo</a>, <a href="https://github.com/radixbio/rbg">RBG</a>, and <a href="https://github.com/">AIGW</a>.
+      I am also a member of the <a href="https://lightseek.org/">LightSeek Foundation</a>.
     </p>
     <div class="hero-links">
       <a href="mailto:sima.mt@alibaba-inc.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>Email</a>
@@ -192,6 +200,7 @@ footer { padding: 36px 0; border-top: 1px solid var(--border); text-align: cente
     <li class="news-item"><span class="news-date">2026.12</span><span class="news-content">Two papers accepted at <strong>ICLR 2027</strong> &mdash; <a href="https://openreview.net/forum?id=KIsuZ4ObE5">SAC</a> (Corresponding Author) and <a href="https://openreview.net/forum?id=LhzycTQBqu">OmniGym</a>.</span></li>
     <li class="news-item"><span class="news-date">2026.11</span><span class="news-content">Talk at <strong>CNCF Artificial Intelligence Technical Community Group</strong>: <a href="https://ocgroups.dev/cncf/group/6auhr3u/event/e5xxdrh">Mooncake: Shared KV Cache and Data Movement for Distributed AI Inference and RL</a>.</span></li>
     <li class="news-item"><span class="news-date">2026.10</span><span class="news-content">New preprint: <a href="https://arxiv.org/abs/2610.38355"><strong>FlatCake</strong></a> (Corresponding Author) &mdash; A Flat KVCache Storage Architecture for LLM Serving.</span></li>
+    <li class="news-item"><span class="news-date">2026.10</span><span class="news-content"><a href="https://github.com/cncf/landscape/pull/5191" target="_blank" rel="noopener noreferrer">Mooncake</a> was added to the <a href="https://landscape.cncf.io/?item=runtime--cloud-native-storage--mooncake" target="_blank" rel="noopener noreferrer">CNCF Landscape</a> under Cloud Native Storage.</span></li>
     <li class="news-item"><span class="news-date">2026.10</span><span class="news-content">Two talks at <a href="https://shenzhen2026.gosim.org/schedule/"><strong>GOSIM Shenzhen 2026</strong></a> on Mooncake for reinforcement learning and inference.</span></li>
     <li class="news-item"><span class="news-date">2026</span><span class="news-content">2 papers accepted at <a href="https://sigops.org/s/conferences/atc/2026/schedule.html"><strong>ATC 2026</strong></a>: Zswap Boost (Corresponding Author) and CacheFS.</span></li>
     <li class="news-item"><span class="news-date">2026</span><span class="news-content">Paper accepted at <strong>SIGCOMM 2026</strong>: Rethinking Transparent TCP Replacement (SMC-R in the Cloud).</span></li>
@@ -379,7 +388,7 @@ footer { padding: 36px 0; border-top: 1px solid var(--border); text-align: cente
     <div class="project-card">
       <h3><a href="https://github.com/kvcache-ai/Mooncake" target="_blank">Mooncake</a> <span class="project-stars">7,382</span></h3>
       <div class="project-role">Maintainer &middot; PyTorch Foundation Project</div>
-      <p>KVCache-centric disaggregated architecture for LLM serving. 172 contributors. Adopted by Alibaba, Ant, JD, Tencent, iFLYTEK, Meituan.</p>
+      <p>KVCache-centric disaggregated architecture for LLM serving. Listed in the <a href="https://landscape.cncf.io/?item=runtime--cloud-native-storage--mooncake" target="_blank" rel="noopener noreferrer">CNCF Landscape</a>. 172 contributors. Adopted by Alibaba, Ant, JD, Tencent, iFLYTEK, Meituan.</p>
       <div class="project-tags"><span>LLM Inference</span><span>KV Cache</span><span>Disaggregation</span><span>RDMA</span></div>
     </div>
     <div class="project-card">
@@ -471,7 +480,7 @@ footer { padding: 36px 0; border-top: 1px solid var(--border); text-align: cente
     <div class="timeline-item">
       <div class="timeline-date">Jul 2021 &ndash; Dec 2023</div>
       <div class="timeline-title">Postdoc &middot; Institute of Automation, CAS &amp; Alibaba</div>
-      <div class="timeline-sub">Advisors: Prof. Zhaoxiang Zhang &amp; Dr. Zhengyu He (Ant Group CTO)</div>
+      <div class="timeline-sub">Advisors: Prof. Zhaoxiang Zhang &amp; Dr. <a href="https://www.antgroup.com/en/about/leadership/zhengyu-he?title=Ant+Group+Management+Team&amp;type=leader" target="_blank" rel="noopener noreferrer">Zhengyu He</a> (Ant Group CTO)</div>
     </div>
     <div class="timeline-item">
       <div class="timeline-date">Sep 2018 &ndash; Nov 2019</div>
@@ -481,7 +490,7 @@ footer { padding: 36px 0; border-top: 1px solid var(--border); text-align: cente
     <div class="timeline-item">
       <div class="timeline-date">Sep 2016 &ndash; Jun 2021</div>
       <div class="timeline-title">Ph.D. in Computer Science &middot; Tsinghua University</div>
-      <div class="timeline-sub">Advisors: Prof. Yongwei Wu (IEEE Fellow) &amp; Prof. Kang Chen</div>
+      <div class="timeline-sub">Advisors: Prof. Yongwei Wu (IEEE Fellow) &amp; Prof. <a href="https://kangchenpku.github.io/" target="_blank" rel="noopener noreferrer">Kang Chen</a></div>
     </div>
     <div class="timeline-item">
       <div class="timeline-date">Jan 2020 &ndash; May 2020</div>
